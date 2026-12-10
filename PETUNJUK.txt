@@ -1,0 +1,21 @@
+APLIKASI KEUANGAN BULANAN 2027 - VERSI 5
+
+FITUR:
+- Menu Januari-Desember, THR, Gaji ke-13, dan Rekap Tahunan.
+- Nominal uang otomatis memakai pemisah ribuan titik saat kolom selesai diedit.
+- THR dan Gaji ke-13 memiliki nominal awal Rp10.008.300 (setara total pendapatan bulanan Statistisi Ahli Muda), dan bisa diedit.
+- Setiap bulan disiapkan rincian tabungan awal:
+  * Tabungan ke Tika: Rp1.000.000
+  * Koperasi Wajib: Rp50.000
+  * Koperasi Sukarela: Rp1.000.000
+  Semua nama dan nominal tabungan dapat diedit atau dihapus.
+- Pendapatan dan pengeluaran dapat diedit.
+- Rekap tahunan menghitung pendapatan, pengeluaran, tabungan, saldo, dan progres target Rp50 juta.
+
+CARA MEMASANG / MEMPERBARUI:
+1. Ekstrak ZIP.
+2. Unggah dan timpa index.html, manifest.json, sw.js pada repository GitHub Pages yang sama.
+3. Commit perubahan dan tunggu GitHub Pages selesai memperbarui.
+4. Buka ulang aplikasi dan refresh. Data transaksi tersimpan di browser/perangkat ini (localStorage), bukan di GitHub.
+
+Catatan: Jangan hapus data situs/browser jika ingin mempertahankan catatan yang sudah tersimpan.
